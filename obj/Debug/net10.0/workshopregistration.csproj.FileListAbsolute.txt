@@ -1,0 +1,14 @@
+C:\Users\stu2000\Desktop\C#\workshopregstration\workshopregistration\bin\Debug\net10.0\workshopregistration.exe
+C:\Users\stu2000\Desktop\C#\workshopregstration\workshopregistration\bin\Debug\net10.0\workshopregistration.deps.json
+C:\Users\stu2000\Desktop\C#\workshopregstration\workshopregistration\bin\Debug\net10.0\workshopregistration.runtimeconfig.json
+C:\Users\stu2000\Desktop\C#\workshopregstration\workshopregistration\bin\Debug\net10.0\workshopregistration.dll
+C:\Users\stu2000\Desktop\C#\workshopregstration\workshopregistration\bin\Debug\net10.0\workshopregistration.pdb
+C:\Users\stu2000\Desktop\C#\workshopregstration\workshopregistration\obj\Debug\net10.0\workshopregistration.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stu2000\Desktop\C#\workshopregstration\workshopregistration\obj\Debug\net10.0\workshopregistration.AssemblyInfoInputs.cache
+C:\Users\stu2000\Desktop\C#\workshopregstration\workshopregistration\obj\Debug\net10.0\workshopregistration.AssemblyInfo.cs
+C:\Users\stu2000\Desktop\C#\workshopregstration\workshopregistration\obj\Debug\net10.0\workshopregistration.csproj.CoreCompileInputs.cache
+C:\Users\stu2000\Desktop\C#\workshopregstration\workshopregistration\obj\Debug\net10.0\workshopregistration.dll
+C:\Users\stu2000\Desktop\C#\workshopregstration\workshopregistration\obj\Debug\net10.0\refint\workshopregistration.dll
+C:\Users\stu2000\Desktop\C#\workshopregstration\workshopregistration\obj\Debug\net10.0\workshopregistration.pdb
+C:\Users\stu2000\Desktop\C#\workshopregstration\workshopregistration\obj\Debug\net10.0\workshopregistration.genruntimeconfig.cache
+C:\Users\stu2000\Desktop\C#\workshopregstration\workshopregistration\obj\Debug\net10.0\ref\workshopregistration.dll
